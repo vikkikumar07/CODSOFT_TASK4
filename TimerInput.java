@@ -13,7 +13,6 @@ public class TimerInput {
             Scanner sc = new Scanner(System.in);
             return sc.nextInt();
         });
-
         try {
             return future.get(seconds, TimeUnit.SECONDS);
 
