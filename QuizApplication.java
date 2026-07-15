@@ -5,5 +5,6 @@ public class QuizApplication {
         Quiz quiz = new Quiz();
 
         quiz.startQuiz();
+
     }
 }
